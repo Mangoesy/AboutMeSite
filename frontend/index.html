@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Yellow</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+  </head>
+  <body>
+    <div class="temp">THIS WEBSITE IS STILL BEING BUILT, EXPECT BUGS</div>
+    <div id="card-wrapper">
+      <div class="button-container">
+        <button
+          id="music"
+          class="float-button music-disk"
+          aria-label="View music"
+        ></button>
+        <button
+          id="projects"
+          class="float-button yellow-rect"
+          aria-label="View projects"
+        ></button>
+        <div class="float-button circle-1"></div>
+        <div class="float-button yellow-circle-1"></div>
+        <div class="float-button rect-2"></div>
+        <div class="float-button yellow-circle-2"></div>
+      </div>
+
+      <div id="card">
+        <div class="extra-slideouts">
+          <button id="back-button" aria-label="Go back">
+            <svg
+              version="1.1"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 122.88 75.32"
+              aria-hidden="true"
+            >
+              <polygon
+                points="0,37.66 37.99,75.32 37.99,51.08 122.88,51.08 122.88,24.24 37.99,24.24 37.99,0 0,37.66"
+              />
+            </svg>
+          </button>
+
+          <div id="textbox" aria-live="polite">
+            <span
+              >Wow dit is een test kan je dit helemaal lezen of loopt hij al te
+              vroeg? dat is een goede vraag als je dit ziet zal het wel goed
+              zijn denk ik. anders weet ik het ook niet.</span
+            >
+            <span
+              >Wow dit is een test kan je dit helemaal lezen of loopt hij al te
+              vroeg? dat is een goede vraag als je dit ziet zal het wel goed
+              zijn denk ik. anders weet ik het ook niet.</span
+            >
+            <span
+              >Wow dit is een test kan je dit helemaal lezen of loopt hij al te
+              vroeg? dat is een goede vraag als je dit ziet zal het wel goed
+              zijn denk ik. anders weet ik het ook niet.</span
+            >
+          </div>
+        </div>
+
+        <!-- Welcome Card -->
+        <article id="welcome-card" class="card-container">
+          <div class="welcome-left">
+            <img src="images/ProfileIMG.png" alt="Yellow's profile picture" />
+          </div>
+          <div class="welcome-right">
+            <div class="textbox">
+              <div class="titlebox">
+                <p id="status">•ONLINE</p>
+                <h1>YELLOW</h1>
+                <div>
+                  <h2>@yellovv.</h2>
+                  <h2 id="viewcount">
+                    <span id="unique-visitors-tooltip" class="tooltiptext"
+                      >xxx unique visitors</span
+                    >
+                    <svg
+                      rpl=""
+                      fill="currentColor"
+                      height="16"
+                      icon-name="show"
+                      viewBox="0 0 20 20"
+                      width="16"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M10 13.9c-2.15 0-3.9-1.75-3.9-3.9S7.85 6.1 10 6.1s3.9 1.75 3.9 3.9-1.75 3.9-3.9 3.9zm0-6a2.1 2.1 0 100 4.2 2.1 2.1 0 000-4.2z"
+                      ></path>
+                      <path
+                        d="M10 16.97c-3.8 0-7.28-2.09-9.08-5.44-.51-.96-.51-2.1 0-3.06C2.72 5.11 6.2 3.03 10 3.03s7.28 2.09 9.08 5.44c.51.96.51 2.1 0 3.06-1.8 3.36-5.28 5.44-9.08 5.44zm0-12.14c-3.14 0-6.01 1.72-7.5 4.5-.22.42-.22.94 0 1.35a8.514 8.514 0 007.5 4.5c3.14 0 6.01-1.72 7.5-4.5.22-.42.22-.94 0-1.35a8.514 8.514 0 00-7.5-4.5z"
+                      ></path>
+                    </svg>
+                    xxx
+                  </h2>
+                </div>
+              </div>
+              <p class="description">
+                Hi! I'm Yellow (or one of my various aliases online). I spend
+                most of my time gaming, watching anime and coding. Occasionally,
+                I like getting outside for biking, backpacking, or just
+                exploring new places. I enjoy diving into projects, learning new
+                things, and challenging myself, whether that's in a game, with a
+                coding problem, or planning a small adventure.
+              </p>
+              <br />
+              <p class="description">
+                I've got a special place in my heart for One Piece. I'm a huge
+                fanboy and always up for discussing theories or favorite arcs. I
+                also love music with rap/hiphop being my favorite.
+              </p>
+            </div>
+            <nav class="iconbar" aria-label="Social links">
+              <a
+                href="https://discord.com/channels/@me"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon"
+                aria-label="Discord"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 50 50"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M 41.625 10.769531 C 37.644531 7.566406 31.347656 7.023438 31.078125 7.003906 C 30.660156 6.96875 30.261719 7.203125 30.089844 7.589844 C 30.074219 7.613281 29.9375 7.929688 29.785156 8.421875 C 32.417969 8.867188 35.652344 9.761719 38.578125 11.578125 C 39.046875 11.867188 39.191406 12.484375 38.902344 12.953125 C 38.710938 13.261719 38.386719 13.429688 38.050781 13.429688 C 37.871094 13.429688 37.6875 13.378906 37.523438 13.277344 C 32.492188 10.15625 26.210938 10 25 10 C 23.789063 10 17.503906 10.15625 12.476563 13.277344 C 12.007813 13.570313 11.390625 13.425781 11.101563 12.957031 C 10.808594 12.484375 10.953125 11.871094 11.421875 11.578125 C 14.347656 9.765625 17.582031 8.867188 20.214844 8.425781 C 20.0625 7.929688 19.925781 7.617188 19.914063 7.589844 C 19.738281 7.203125 19.34375 6.960938 18.921875 7.003906 C 18.652344 7.023438 12.355469 7.566406 8.320313 10.8125 C 6.214844 12.761719 2 24.152344 2 34 C 2 34.175781 2.046875 34.34375 2.132813 34.496094 C 5.039063 39.605469 12.972656 40.941406 14.78125 41 C 14.789063 41 14.800781 41 14.8125 41 C 15.132813 41 15.433594 40.847656 15.621094 40.589844 L 17.449219 38.074219 C 12.515625 36.800781 9.996094 34.636719 9.851563 34.507813 C 9.4375 34.144531 9.398438 33.511719 9.765625 33.097656 C 10.128906 32.683594 10.761719 32.644531 11.175781 33.007813 C 11.234375 33.0625 15.875 37 25 37 C 34.140625 37 38.78125 33.046875 38.828125 33.007813 C 39.242188 32.648438 39.871094 32.683594 40.238281 33.101563 C 40.601563 33.515625 40.5625 34.144531 40.148438 34.507813 C 40.003906 34.636719 37.484375 36.800781 32.550781 38.074219 L 34.378906 40.589844 C 34.566406 40.847656 34.867188 41 35.1875 41 C 35.199219 41 35.210938 41 35.21875 41 C 37.027344 40.941406 44.960938 39.605469 47.867188 34.496094 C 47.953125 34.34375 48 34.175781 48 34 C 48 24.152344 43.785156 12.761719 41.625 10.769531 Z M 18.5 30 C 16.566406 30 15 28.210938 15 26 C 15 23.789063 16.566406 22 18.5 22 C 20.433594 22 22 23.789063 22 26 C 22 28.210938 20.433594 30 18.5 30 Z M 31.5 30 C 29.566406 30 28 28.210938 28 26 C 28 23.789063 29.566406 22 31.5 22 C 33.433594 22 35 23.789063 35 26 C 35 28.210938 33.433594 30 31.5 30 Z"
+                  ></path>
+                </svg>
+              </a>
+              <a
+                href="https://music.youtube.com/playlist?list=PLU5lLIdz540owVsaYTX5Ytkk6Y1xN9kkS"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon"
+                aria-label="YouTube Music"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 50 50"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M 25 3 C 12.85 3 3 12.85 3 25 C 3 37.15 12.85 47 25 47 C 37.15 47 47 37.15 47 25 C 47 12.85 37.15 3 25 3 z M 25 11 C 32.72 11 39 17.28 39 25 C 39 32.72 32.72 39 25 39 C 17.28 39 11 32.72 11 25 C 11 17.28 17.28 11 25 11 z M 25 13 C 18.383 13 13 18.383 13 25 C 13 31.617 18.383 37 25 37 C 31.617 37 37 31.617 37 25 C 37 18.383 31.617 13 25 13 z M 22.019531 18.501953 C 22.194031 18.505203 22.366984 18.552484 22.521484 18.646484 L 31.521484 24.146484 C 31.817484 24.327484 32 24.651 32 25 C 32 25.349 31.818484 25.671516 31.521484 25.853516 L 22.521484 31.353516 C 22.361484 31.450516 22.181 31.5 22 31.5 C 21.832 31.5 21.663719 31.456094 21.511719 31.371094 C 21.195719 31.194094 21 30.861 21 30.5 L 21 19.5 C 21 19.139 21.195719 18.805906 21.511719 18.628906 C 21.670219 18.540906 21.845031 18.498703 22.019531 18.501953 z"
+                  ></path>
+                </svg>
+              </a>
+              <a
+                href="https://www.reddit.com/user/Major_Programmer_569/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon"
+                aria-label="Reddit"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 50 50"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M 29 3 C 26.896 3 24.427687 4.636625 24.054688 12.015625 C 24.368687 12.007625 24.682 12 25 12 C 25.353 12 25.701781 12.007578 26.050781 12.017578 C 26.288781 7.5845781 27.354 5 29 5 C 29.703 5 30.091938 5.3873594 30.835938 6.1933594 C 31.702938 7.1333594 32.843547 8.3378281 35.060547 8.7988281 C 35.024547 8.5368281 35 8.271 35 8 C 35 7.578 35.045906 7.1665312 35.128906 6.7695312 C 33.753906 6.3935312 33.015688 5.6088906 32.304688 4.8378906 C 31.510687 3.9768906 30.61 3 29 3 z M 41 4 C 38.794 4 37 5.795 37 8 C 37 10.205 38.794 12 41 12 C 43.206 12 45 10.205 45 8 C 45 5.795 43.206 4 41 4 z M 25 14 C 12.869 14 3 20.178 3 29 C 3 37.822 12.869 45 25 45 C 37.131 45 47 37.822 47 29 C 47 20.178 37.131 14 25 14 z M 7.5 14.949219 C 6.04 14.949219 4.65275 15.53375 3.59375 16.59375 C 1.87175 18.31575 1.5247656 20.797656 2.5097656 22.847656 C 4.0197656 19.920656 6.5990781 17.423453 9.9550781 15.564453 C 9.1930781 15.177453 8.365 14.949219 7.5 14.949219 z M 42.5 14.949219 C 41.635 14.949219 40.805922 15.177453 40.044922 15.564453 C 43.399922 17.423453 45.980234 19.920656 47.490234 22.847656 C 48.475234 20.796656 48.12825 18.31575 46.40625 16.59375 C 45.34625 15.53375 43.96 14.949219 42.5 14.949219 z M 17 23 C 18.657 23 20 24.343 20 26 C 20 27.656 18.657 29 17 29 C 15.343 29 14 27.656 14 26 C 14 24.343 15.343 23 17 23 z M 33 23 C 34.656 23 36 24.343 36 26 C 36 27.656 34.656 29 33 29 C 31.344 29 30 27.656 30 26 C 30 24.343 31.344 23 33 23 z M 16.070312 34.013672 C 16.321562 34.057047 16.557297 34.195922 16.716797 34.419922 C 16.823797 34.568922 19.167 37.699219 25 37.699219 C 30.912 37.699219 33.25925 34.458781 33.28125 34.425781 C 33.59725 33.974781 34.223781 33.862641 34.675781 34.181641 C 35.126781 34.498641 35.234969 35.122219 34.917969 35.574219 C 34.799969 35.742219 31.939 39.699219 25 39.699219 C 18.06 39.699219 15.200031 35.742219 15.082031 35.574219 C 14.765031 35.122219 14.874172 34.499641 15.326172 34.181641 C 15.551672 34.023141 15.819063 33.970297 16.070312 34.013672 z"
+                  ></path>
+                </svg>
+              </a>
+              <a
+                href="https://steamcommunity.com/id/LilYqsd"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon"
+                aria-label="Steam"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 50 50"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M 12 3 C 7.04 3 3 7.04 3 12 L 3 25.390625 L 16.449219 32.109375 C 16.939219 32.349375 17.140625 32.949219 16.890625 33.449219 C 16.720625 33.799219 16.37 34 16 34 C 15.85 34 15.700781 33.970625 15.550781 33.890625 L 3 27.619141 L 3 38 C 3 42.96 7.04 47 12 47 L 38 47 C 42.96 47 47 42.96 47 38 L 47 12 C 47 7.04 42.96 3 38 3 L 12 3 z M 31.5 9 C 36.74 9 41 13.26 41 18.5 C 41 23.74 36.74 28 31.5 28 C 30.4 28 29.340078 27.819219 28.330078 27.449219 L 23.580078 31.029297 C 23.860078 31.819297 24 32.65 24 33.5 C 24 37.64 20.64 41 16.5 41 C 12.36 41 9 37.64 9 33.5 C 9 33.28 9.0095312 33.069375 9.0195312 32.859375 L 14.660156 35.679688 C 15.080156 35.889688 15.54 36 16 36 C 17.14 36 18.169688 35.359844 18.679688 34.339844 C 19.419687 32.859844 18.819844 31.060312 17.339844 30.320312 L 11.890625 27.589844 C 13.160625 26.589844 14.76 26 16.5 26 C 17.4 26 18.289141 26.160703 19.119141 26.470703 L 22.570312 21.75 C 22.190313 20.71 22 19.62 22 18.5 C 22 13.26 26.26 9 31.5 9 z M 31.5 13 C 28.474279 13 26 15.474279 26 18.5 C 26 21.525721 28.474279 24 31.5 24 C 34.525721 24 37 21.525721 37 18.5 C 37 15.474279 34.525721 13 31.5 13 z M 31.5 15 C 33.444841 15 35 16.555159 35 18.5 C 35 20.444841 33.444841 22 31.5 22 C 29.555159 22 28 20.444841 28 18.5 C 28 16.555159 29.555159 15 31.5 15 z"
+                  ></path>
+                </svg>
+              </a>
+              <a
+                href="https://github.com/Mangoesy"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon"
+                aria-label="GitHub"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 50 50"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M17.791,46.836C18.502,46.53,19,45.823,19,45v-5.4c0-0.197,0.016-0.402,0.041-0.61C19.027,38.994,19.014,38.997,19,39 c0,0-3,0-3.6,0c-1.5,0-2.8-0.6-3.4-1.8c-0.7-1.3-1-3.5-2.8-4.7C8.9,32.3,9.1,32,9.7,32c0.6,0.1,1.9,0.9,2.7,2c0.9,1.1,1.8,2,3.4,2 c2.487,0,3.82-0.125,4.622-0.555C21.356,34.056,22.649,33,24,33v-0.025c-5.668-0.182-9.289-2.066-10.975-4.975 c-3.665,0.042-6.856,0.405-8.677,0.707c-0.058-0.327-0.108-0.656-0.151-0.987c1.797-0.296,4.843-0.647,8.345-0.714 c-0.112-0.276-0.209-0.559-0.291-0.849c-3.511-0.178-6.541-0.039-8.187,0.097c-0.02-0.332-0.047-0.663-0.051-0.999 c1.649-0.135,4.597-0.27,8.018-0.111c-0.079-0.5-0.13-1.011-0.13-1.543c0-1.7,0.6-3.5,1.7-5c-0.5-1.7-1.2-5.3,0.2-6.6 c2.7,0,4.6,1.3,5.5,2.1C21,13.4,22.9,13,25,13s4,0.4,5.6,1.1c0.9-0.8,2.8-2.1,5.5-2.1c1.5,1.4,0.7,5,0.2,6.6c1.1,1.5,1.7,3.2,1.6,5 c0,0.484-0.045,0.951-0.11,1.409c3.499-0.172,6.527-0.034,8.204,0.102c-0.002,0.337-0.033,0.666-0.051,0.999 c-1.671-0.138-4.775-0.28-8.359-0.089c-0.089,0.336-0.197,0.663-0.325,0.98c3.546,0.046,6.665,0.389,8.548,0.689 c-0.043,0.332-0.093,0.661-0.151,0.987c-1.912-0.306-5.171-0.664-8.879-0.682C35.112,30.873,31.557,32.75,26,32.969V33 c2.6,0,5,3.9,5,6.6V45c0,0.823,0.498,1.53,1.209,1.836C41.37,43.804,48,35.164,48,25C48,12.318,37.683,2,25,2S2,12.318,2,25 C2,35.164,8.63,43.804,17.791,46.836z"
+                  ></path>
+                </svg>
+              </a>
+            </nav>
+          </div>
+        </article>
+
+        <!-- Music Card -->
+        <article id="music-card" class="card-container">
+          <div class="left">
+            <div class="album-info">
+              <div class="album-cover">
+                <img
+                  class="cover"
+                  src="images/music-album-cover-fav.jpg"
+                  alt="DANGEROUS SUMMER album cover"
+                />
+                <img
+                  class="rating"
+                  src="images/stars.png"
+                  alt="5 star rating"
+                />
+              </div>
+              <div class="artist-info">
+                <img src="images/music-artist-fav.jpg" alt="Yeat" />
+                <h2>Yeat</h2>
+              </div>
+              <h1>DANGEROUS SUMMER</h1>
+              <div class="track-info">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20 2H4a2 2 0 00-2 2v16a2 2 0 002 2h16a2 2 0 002-2V4a2 2 0 00-2-2ZM8 6h8a1 1 0 110 2H9v3h5a1 1 0 010 2H9v3h7a1 1 0 010 2H8a1 1 0 01-1-1V7a1 1 0 011-1Z"
+                  ></path>
+                </svg>
+                <span>Album • 2025</span>
+                <span class="track-details">11 songs • 33 minutes</span>
+              </div>
+            </div>
+          </div>
+          <div class="right">
+            <section class="albums-container">
+              <h1 class="title">Fav Albums</h1>
+              <div class="albums">
+                <div class="track">
+                  <div class="music-cover">
+                    <img
+                      src="images/music-CANTRUSHGREATNESS.jpg"
+                      alt="CAN'T RUSH GREATNESS album cover"
+                    />
+                  </div>
+                  <div class="music-info">
+                    <h3>CAN'T RUSH GREATNESS</h3>
+                    <span>Central Cee</span>
+                    <span>17 songs • 49 minutes</span>
+                  </div>
+                </div>
+                <div class="track">
+                  <div class="music-cover">
+                    <img src="images/music-GNX.jpg" alt="GNX album cover" />
+                  </div>
+                  <div class="music-info">
+                    <h3>GNX</h3>
+                    <span>Kendrick Lamar</span>
+                    <span>12 songs • 44 minutes</span>
+                  </div>
+                </div>
+                <div class="track">
+                  <div class="music-cover">
+                    <img
+                      src="images/music-CHROMAKOPIA.jpg"
+                      alt="CHROMAKOPIA album cover"
+                    />
+                  </div>
+                  <div class="music-info">
+                    <h3>CHROMAKOPIA</h3>
+                    <span>Tyler the Creator</span>
+                    <span>14 songs • 53 minutes</span>
+                  </div>
+                </div>
+                <div class="track">
+                  <div class="music-cover">
+                    <img
+                      src="images/music-KINGOFTHEMISCHIEVOUSSOUTHVOL2.jpg"
+                      alt="King Of The Mischievous South Vol. 2 album cover"
+                    />
+                  </div>
+                  <div class="music-info">
+                    <h3>King Of The Mischievous South Vol. 2</h3>
+                    <span>Denzel Curry</span>
+                    <span>15 songs • 34 minutes</span>
+                  </div>
+                </div>
+                <div class="track">
+                  <div class="music-cover">
+                    <img
+                      src="images/music-AMERICANDREAM.jpg"
+                      alt="american dream album cover"
+                    />
+                  </div>
+                  <div class="music-info">
+                    <h3>american dream</h3>
+                    <span>21 Savage</span>
+                    <span>15 songs • 46 minutes</span>
+                  </div>
+                </div>
+                <div class="track">
+                  <div class="music-cover">
+                    <img src="images/music-MUSIC.jpg" alt="MUSIC album cover" />
+                  </div>
+                  <div class="music-info">
+                    <h3>MUSIC</h3>
+                    <span>Playboi Carti</span>
+                    <span>30 songs • 1 hour 16 minutes</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="tracks-container">
+              <h1 class="title">Fav Tracks</h1>
+              <div class="tracks">
+                <div class="track">
+                  <div class="music-cover">
+                    <img
+                      src="images/music-LYFESTYLE.jpg"
+                      alt="LYFESTYLE album cover"
+                    />
+                  </div>
+                  <div class="music-info">
+                    <h3>GEEK TIMË</h3>
+                    <span>LYFESTYLE • Yeat</span>
+                  </div>
+                </div>
+                <div class="track">
+                  <div class="music-cover">
+                    <img
+                      src="images/music-HARDSTONEPSYCHO.jpg"
+                      alt="HARDSTONE PSYCHO album cover"
+                    />
+                  </div>
+                  <div class="music-info">
+                    <h3>BROTHER STONE (feat. Kodak Black)</h3>
+                    <span>HARDSTONE PSYCHO • Don Toliver</span>
+                  </div>
+                </div>
+                <div class="track">
+                  <div class="music-cover">
+                    <img
+                      src="images/music-BADASS.jpg"
+                      alt="B4.DA.$$ album cover"
+                    />
+                  </div>
+                  <div class="music-info">
+                    <h3>Christ Conscious</h3>
+                    <span>B4.DA.$$ • Joey Badass</span>
+                  </div>
+                </div>
+                <div class="track">
+                  <div class="music-cover">
+                    <img
+                      src="images/music-CANTRUSHGREATNESS.jpg"
+                      alt="CAN'T RUSH GREATNESS album cover"
+                    />
+                  </div>
+                  <div class="music-info">
+                    <h3>St. Patrick's</h3>
+                    <span>CAN'T RUSH GREATNESS • Central Cee</span>
+                  </div>
+                </div>
+                <div class="track">
+                  <div class="music-cover">
+                    <img
+                      src="images/music-KINGOFCALIFORNIA.jpg"
+                      alt="KING OF CALIFORNIA single cover"
+                    />
+                  </div>
+                  <div class="music-info">
+                    <h3>KING OF CALIFORNIA</h3>
+                    <span>Single • Lil Darkie</span>
+                  </div>
+                </div>
+                <div class="track">
+                  <div class="music-cover">
+                    <img
+                      src="images/music-HOPOFTHEPORCH.jpg"
+                      alt="HOP OFF THE PORCH single cover"
+                    />
+                  </div>
+                  <div class="music-info">
+                    <h3>HOP OFF THE PORCH</h3>
+                    <span>Single • GODHANDUSA</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <script>
+      const musicButton = document.getElementById("music");
+      const projectsButton = document.getElementById("projects");
+
+      const card = document.getElementById("card");
+      const welcomeCard = document.getElementById("welcome-card");
+      const musicCard = document.getElementById("music-card");
+
+      const backButton = document.getElementById("back-button");
+      const textbox = document.getElementById("textbox");
+      const body = document.body;
+
+      // Only include pages that actually exist
+      const pages = [musicCard].filter(Boolean);
+
+      /* ---------- helpers ---------- */
+
+      function setExpanded(expanded) {
+        card.classList.toggle("expanded", expanded);
+        body.classList.toggle("expanded", expanded);
+        backButton.classList.toggle("expanded", expanded);
+        textbox.classList.toggle("expanded", expanded);
+      }
+
+      function showPage(page) {
+        pages.forEach((p) => {
+          if (p === page) {
+            p.classList.add("showing");
+            p.classList.add("expanded");
+          } else {
+            p.classList.remove("showing");
+            p.classList.remove("expanded");
+          }
+        });
+      }
+
+      /* ---------- main ---------- */
+
+      // animation needs fixing
+      function openPage(page) {
+        // Start hiding welcome card
+        welcomeCard.classList.add("hiding");
+
+        // Add expanding animation to card
+        card.classList.add("expanding");
+
+        // After welcome card fade out, hide it with display none and expand card
+        setTimeout(() => {
+          welcomeCard.classList.add("expanded");
+          card.classList.add("expanded");
+          body.classList.add("expanded");
+          backButton.classList.add("expanded");
+          textbox.classList.add("expanded");
+          showPage(page);
+        }, 400);
+
+        // Remove expanding class after animation
+        setTimeout(() => {
+          card.classList.remove("expanding");
+        }, 700);
+      }
+
+      function closePages() {
+        // Start collapsing the card IMMEDIATELY while music is still visible
+        card.classList.remove("expanded");
+        body.classList.remove("expanded");
+        backButton.classList.remove("expanded");
+        textbox.classList.remove("expanded");
+
+        // Add hiding class to music card to trigger fade out (but keep in DOM!)
+        pages.forEach((p) => {
+          p.classList.add("hiding");
+        });
+
+        // After collapse FULLY completes (700ms + small buffer), swap cards
+        setTimeout(() => {
+          pages.forEach((p) => {
+            p.classList.remove("showing");
+            p.classList.remove("expanded"); // Remove from DOM
+            p.classList.remove("hiding");
+          });
+
+          // Show welcome card
+          welcomeCard.classList.remove("expanded");
+          welcomeCard.classList.remove("hiding");
+          welcomeCard.classList.add("showing");
+        }, 750); // 700ms collapse + 50ms buffer
+
+        // Clean up after fade in completes
+        setTimeout(() => {
+          welcomeCard.classList.remove("showing");
+        }, 1250); // 750ms + 500ms animation
+      }
+
+      /* ---------- events ---------- */
+
+      musicButton.addEventListener("click", () => openPage(musicCard));
+      if (projectsButton) {
+        projectsButton.addEventListener("click", () =>
+          alert("Games page coming soon!")
+        );
+      }
+
+      backButton.addEventListener("click", closePages);
+
+      /* ---------- Discord Status Updates ---------- */
+
+      async function updateStatus() {
+        try {
+          const response = await fetch("http://localhost:3000/api/user");
+          const user = await response.json();
+
+          const statusP = document.getElementById("status");
+
+          if (!user.found) {
+            statusP.textContent = "•OFFLINE";
+            statusP.style.color = "#6d6d6d";
+            return;
+          }
+
+          const colors = {
+            online: "#9cba97",
+            idle: "#fccb59",
+            dnd: "#e97474",
+            offline: "#6d6d6d",
+          };
+
+          const text = {
+            online: "•ONLINE",
+            idle: "•IDLE",
+            dnd: "•DO NOT DISTURB",
+            offline: "•OFFLINE",
+          };
+
+          if (user.presence.status != "offline") {
+            statusP.style.color = colors["online"];
+            statusP.textContent = text["online"];
+          } else {
+            statusP.style.color = colors["offline"];
+            statusP.textContent = text["offline"];
+          }
+        } catch (error) {
+          console.log("Status update failed:", error);
+        }
+      }
+
+      updateStatus();
+      setInterval(updateStatus, 1000);
+
+      /* ---------- View Tracking ---------- */
+
+      // Track page view on load
+      async function trackPageView() {
+        try {
+          const response = await fetch("http://localhost:3000/api/track-view", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+            },
+          });
+
+          const data = await response.json();
+
+          if (data.success) {
+            updateViewCount(data.totalViews);
+            updateUniqueVisitors(data.uniqueVisitors);
+          }
+        } catch (error) {
+          console.error("Error tracking page view:", error);
+          // Fallback: load view count without tracking
+          loadViewCount();
+          loadUniqueVisitors();
+        }
+      }
+
+      // Load current total view count
+      async function loadViewCount() {
+        try {
+          const response = await fetch("http://localhost:3000/api/views/total");
+          const data = await response.json();
+          updateViewCount(data.totalViews);
+        } catch (error) {
+          console.error("Error loading view count:", error);
+        }
+      }
+
+      // Load current unique visitor count
+      async function loadUniqueVisitors() {
+        try {
+          const response = await fetch(
+            "http://localhost:3000/api/views/unique"
+          );
+          const data = await response.json();
+          updateUniqueVisitors(data.uniqueVisitors);
+        } catch (error) {
+          console.error("Error loading unique visitors:", error);
+        }
+      }
+
+      // Update view count in the UI
+      function updateViewCount(count) {
+        const viewNumber = document.getElementById("viewcount");
+        if (viewNumber) {
+          // Format number with commas
+          viewNumber.lastChild.textContent = " " + count.toLocaleString();
+        }
+      }
+
+      // Update unique visitor count in the tooltip
+      function updateUniqueVisitors(count) {
+        const uniqueVisitorsTooltip = document.getElementById(
+          "unique-visitors-tooltip"
+        );
+        if (uniqueVisitorsTooltip) {
+          // Format number with commas
+          if (count == 1) {
+            uniqueVisitorsTooltip.textContent =
+          count.toLocaleString() + " unique visitor";
+          } else {
+            uniqueVisitorsTooltip.textContent =
+          count.toLocaleString() + " unique visitors";
+          }
+        }
+      }
+
+      // Fetch page view data and update both counts
+      trackPageView();
+
+      // Set intervals to periodically load the data
+      setInterval(loadViewCount, 10000);
+      setInterval(loadUniqueVisitors, 10000);
+    </script>
+  </body>
+</html>
