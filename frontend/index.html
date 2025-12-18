@@ -11,19 +11,28 @@
     <div class="temp">THIS WEBSITE IS STILL BEING BUILT, EXPECT BUGS</div>
     <div id="card-wrapper">
       <div class="button-container">
-        <button
+        <div
           id="music"
-          class="float-button music-disk"
-          aria-label="View music"
-        ></button>
-        <button
-          id="projects"
-          class="float-button yellow-rect"
-          aria-label="View projects"
-        ></button>
+          class="float-button"
+          aria-label="View music page"
+        >
+          <img src="images/welcome/musicdisk.png" />
+        </div>
+        <div
+          id="anime"
+          class="float-button"
+          aria-label="View anime page"
+        >
+          <img src="images/welcome/animetv.png" />
+        </div>
         <div class="float-button circle-1"></div>
         <div class="float-button yellow-circle-1"></div>
-        <div class="float-button rect-2"></div>
+        
+        <div id="games"
+          class="float-button"
+          aria-label="View projects">
+          <img src="images/welcome/gamecontroller.png" />
+        </div>
         <div class="float-button yellow-circle-2"></div>
       </div>
 
@@ -43,28 +52,25 @@
           </button>
 
           <div id="textbox" aria-live="polite">
-            <span
-              >Wow dit is een test kan je dit helemaal lezen of loopt hij al te
-              vroeg? dat is een goede vraag als je dit ziet zal het wel goed
-              zijn denk ik. anders weet ik het ook niet.</span
-            >
-            <span
-              >Wow dit is een test kan je dit helemaal lezen of loopt hij al te
-              vroeg? dat is een goede vraag als je dit ziet zal het wel goed
-              zijn denk ik. anders weet ik het ook niet.</span
-            >
-            <span
-              >Wow dit is een test kan je dit helemaal lezen of loopt hij al te
-              vroeg? dat is een goede vraag als je dit ziet zal het wel goed
-              zijn denk ik. anders weet ik het ook niet.</span
-            >
+            <span>
+              Holy a slider! That's dope dude! Does it ever end? Oh I can hover
+              to pause it? Wow cool dude!
+            </span>
+            <span>
+              Holy a slider! That's dope dude! Does it ever end? Oh I can hover
+              to pause it? Wow cool dude!
+            </span>
+            <span>
+              Holy a slider! That's dope dude! Does it ever end? Oh I can hover
+              to pause it? Wow cool dude!
+            </span>
           </div>
         </div>
 
         <!-- Welcome Card -->
         <article id="welcome-card" class="card-container">
           <div class="welcome-left">
-            <img src="images/ProfileIMG.png" alt="Yellow's profile picture" />
+            <img src="images/welcome/ProfileIMG.png" alt="Yellow's profile picture" />
           </div>
           <div class="welcome-right">
             <div class="textbox">
@@ -203,13 +209,14 @@
         </article>
 
         <!-- Music Card -->
-        <article id="music-card" class="card-container">
-          <div class="left">
-            <div class="album-info">
-              <div class="album-cover">
+        <article id="music-card" class="page-card card-container">
+          <!-- LEFT PANEL -->
+          <div class="page-left">
+            <div class="featured-content">
+              <!-- Featured Album Cover -->
+              <div class="featured-image">
                 <img
-                  class="cover"
-                  src="images/music-album-cover-fav.jpg"
+                  src="images/music/music-album-cover-fav.jpg"
                   alt="DANGEROUS SUMMER album cover"
                 />
                 <img
@@ -218,99 +225,107 @@
                   alt="5 star rating"
                 />
               </div>
-              <div class="artist-info">
-                <img src="images/music-artist-fav.jpg" alt="Yeat" />
+
+              <!-- Artist Info -->
+              <div class="featured-author">
+                <img src="images/music/music-artist-fav.jpg" alt="Yeat" />
                 <h2>Yeat</h2>
               </div>
-              <h1>DANGEROUS SUMMER</h1>
-              <div class="track-info">
+
+              <!-- Album Title -->
+              <h1 class="featured-title">DANGEROUS SUMMER</h1>
+
+              <!-- Album Metadata -->
+              <div class="featured-meta">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   height="24"
                   viewBox="0 0 24 24"
                   width="24"
-                  aria-hidden="true"
                 >
                   <path
                     d="M20 2H4a2 2 0 00-2 2v16a2 2 0 002 2h16a2 2 0 002-2V4a2 2 0 00-2-2ZM8 6h8a1 1 0 110 2H9v3h5a1 1 0 010 2H9v3h7a1 1 0 010 2H8a1 1 0 01-1-1V7a1 1 0 011-1Z"
                   ></path>
                 </svg>
                 <span>Album • 2025</span>
-                <span class="track-details">11 songs • 33 minutes</span>
+                <span class="meta-details">11 songs • 33 minutes</span>
               </div>
             </div>
           </div>
-          <div class="right">
-            <section class="albums-container">
-              <h1 class="title">Fav Albums</h1>
-              <div class="albums">
-                <div class="track">
-                  <div class="music-cover">
+
+          <!-- RIGHT PANEL -->
+          <div class="page-right two-cols">
+            <!-- Favorite Albums Section -->
+            <section class="content-section">
+              <h1 class="section-title">Fav Albums</h1>
+              <div class="item-list">
+                <div class="item">
+                  <div class="item-thumbnail">
                     <img
-                      src="images/music-CANTRUSHGREATNESS.jpg"
+                      src="images/music/music-CANTRUSHGREATNESS.jpg"
                       alt="CAN'T RUSH GREATNESS album cover"
                     />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>CAN'T RUSH GREATNESS</h3>
                     <span>Central Cee</span>
                     <span>17 songs • 49 minutes</span>
                   </div>
                 </div>
-                <div class="track">
-                  <div class="music-cover">
-                    <img src="images/music-GNX.jpg" alt="GNX album cover" />
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img src="images/music/music-GNX.jpg" alt="GNX album cover" />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>GNX</h3>
                     <span>Kendrick Lamar</span>
                     <span>12 songs • 44 minutes</span>
                   </div>
                 </div>
-                <div class="track">
-                  <div class="music-cover">
+                <div class="item">
+                  <div class="item-thumbnail">
                     <img
-                      src="images/music-CHROMAKOPIA.jpg"
+                      src="images/music/music-CHROMAKOPIA.jpg"
                       alt="CHROMAKOPIA album cover"
                     />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>CHROMAKOPIA</h3>
                     <span>Tyler the Creator</span>
                     <span>14 songs • 53 minutes</span>
                   </div>
                 </div>
-                <div class="track">
-                  <div class="music-cover">
+                <div class="item">
+                  <div class="item-thumbnail">
                     <img
-                      src="images/music-KINGOFTHEMISCHIEVOUSSOUTHVOL2.jpg"
+                      src="images/music/music-KINGOFTHEMISCHIEVOUSSOUTHVOL2.jpg"
                       alt="King Of The Mischievous South Vol. 2 album cover"
                     />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>King Of The Mischievous South Vol. 2</h3>
                     <span>Denzel Curry</span>
                     <span>15 songs • 34 minutes</span>
                   </div>
                 </div>
-                <div class="track">
-                  <div class="music-cover">
+                <div class="item">
+                  <div class="item-thumbnail">
                     <img
-                      src="images/music-AMERICANDREAM.jpg"
+                      src="images/music/music-AMERICANDREAM.jpg"
                       alt="american dream album cover"
                     />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>american dream</h3>
                     <span>21 Savage</span>
                     <span>15 songs • 46 minutes</span>
                   </div>
                 </div>
-                <div class="track">
-                  <div class="music-cover">
-                    <img src="images/music-MUSIC.jpg" alt="MUSIC album cover" />
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img src="images/music/music-MUSIC.jpg" alt="MUSIC album cover" />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>MUSIC</h3>
                     <span>Playboi Carti</span>
                     <span>30 songs • 1 hour 16 minutes</span>
@@ -318,77 +333,79 @@
                 </div>
               </div>
             </section>
-            <section class="tracks-container">
-              <h1 class="title">Fav Tracks</h1>
-              <div class="tracks">
-                <div class="track">
-                  <div class="music-cover">
+
+            <!-- Favorite Tracks Section -->
+            <section class="content-section">
+              <h1 class="section-title">Fav Tracks</h1>
+              <div class="item-list">
+                <div class="item">
+                  <div class="item-thumbnail">
                     <img
-                      src="images/music-LYFESTYLE.jpg"
+                      src="images/music/music-LYFESTYLE.jpg"
                       alt="LYFESTYLE album cover"
                     />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>GEEK TIMË</h3>
                     <span>LYFESTYLE • Yeat</span>
                   </div>
                 </div>
-                <div class="track">
-                  <div class="music-cover">
+                <div class="item">
+                  <div class="item-thumbnail">
                     <img
-                      src="images/music-HARDSTONEPSYCHO.jpg"
+                      src="images/music/music-HARDSTONEPSYCHO.jpg"
                       alt="HARDSTONE PSYCHO album cover"
                     />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>BROTHER STONE (feat. Kodak Black)</h3>
                     <span>HARDSTONE PSYCHO • Don Toliver</span>
                   </div>
                 </div>
-                <div class="track">
-                  <div class="music-cover">
+                <div class="item">
+                  <div class="item-thumbnail">
                     <img
-                      src="images/music-BADASS.jpg"
+                      src="images/music/music-BADASS.jpg"
                       alt="B4.DA.$$ album cover"
                     />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>Christ Conscious</h3>
                     <span>B4.DA.$$ • Joey Badass</span>
                   </div>
                 </div>
-                <div class="track">
-                  <div class="music-cover">
+                <div class="item">
+                  <div class="item-thumbnail">
                     <img
-                      src="images/music-CANTRUSHGREATNESS.jpg"
+                      src="images/music/music-CANTRUSHGREATNESS.jpg"
                       alt="CAN'T RUSH GREATNESS album cover"
                     />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>St. Patrick's</h3>
                     <span>CAN'T RUSH GREATNESS • Central Cee</span>
                   </div>
                 </div>
-                <div class="track">
-                  <div class="music-cover">
+                <div class="item">
+                  <div class="item-thumbnail">
                     <img
-                      src="images/music-KINGOFCALIFORNIA.jpg"
+                      src="images/music/music-KINGOFCALIFORNIA.jpg"
                       alt="KING OF CALIFORNIA single cover"
                     />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>KING OF CALIFORNIA</h3>
                     <span>Single • Lil Darkie</span>
                   </div>
                 </div>
-                <div class="track">
-                  <div class="music-cover">
+                <div class="item">
+                  <div class="item-thumbnail">
                     <img
-                      src="images/music-HOPOFTHEPORCH.jpg"
+                      src="images/music/music-HOPOFTHEPORCH.jpg"
                       alt="HOP OFF THE PORCH single cover"
                     />
                   </div>
-                  <div class="music-info">
+                  <div class="item-details">
                     <h3>HOP OFF THE PORCH</h3>
                     <span>Single • GODHANDUSA</span>
                   </div>
@@ -397,23 +414,330 @@
             </section>
           </div>
         </article>
+
+        <!-- Anime Card -->
+        <article id="anime-card" class="page-card card-container">
+          <!-- LEFT PANEL -->
+          <div class="page-left">
+            <div class="featured-content">
+              <!-- Featured Album Cover -->
+              <div class="featured-image">
+                <img
+                  src="images/anime/anime-anime-cover-fav.jpg"
+                  alt="DANGEROUS SUMMER album cover"
+                />
+                <img
+                  class="rating"
+                  src="images/stars.png"
+                  alt="5 star rating"
+                />
+              </div>
+              <div class="anime-title-row">
+                <h1 class="anime-title">One Piece</h1>
+                <div class="anime-studio">
+                  <h2>Toei Animation</h2>
+                  <span>Episodes 1153+</span>
+                </div>
+              </div>
+              <!-- Album Metadata -->
+            </div>
+          </div>
+
+          <!-- RIGHT PANEL -->
+          <div class="page-right">
+            <!-- Favorite Anime Section -->
+            <section class="content-section">
+              <h1 class="section-title">Fav Anime</h1>
+              <div class="item-list">
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img src="images/anime/anime-FRIEREN.jpg" alt="Frieren cover" />
+                  </div>
+                  <div class="item-details">
+                    <h3>Frieren</h3>
+                    <span>MADHOUSE</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/anime/anime-THEAPOTHECARYDIARIES.jpg"
+                      alt="The Apothecary Diaries cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>The Apothecary Diaries</h3>
+                    <span>OLM, TOHO animation STUDIO</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/anime/anime-SPYXFAMILY.jpg"
+                      alt="Spy X Family cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>Spy X Family</h3>
+                    <span>WIT STUDIO, CloverWorks</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/anime/anime-DEMONSLAYER.jpg"
+                      alt="Demon Slayer cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>Demon Slayer</h3>
+                    <span>ufotable</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/anime/anime-LAIDBACKCAMP.jpg"
+                      alt="Laid-Back Camp cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>Laid-Back Camp</h3>
+                    <span>C-Station</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img src="images/anime/anime-DRSTONE.jpg" alt="Dr. Stone cover" />
+                  </div>
+                  <div class="item-details">
+                    <h3>Dr. STONE</h3>
+                    <span>TMS Entertainment</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </article>
+
+        <!-- Games Card -->
+        <article id="games-card" class="page-card card-container">
+          <!-- LEFT PANEL -->
+          <div class="page-left">
+            <div class="featured-content">
+              <!-- Featured Album Cover -->
+              <div class="featured-image">
+                <img
+                  src="images/games/games-cover-fav.jpg"
+                  alt="AAAAA"
+                />
+                <img
+                  class="rating"
+                  src="images/stars.png"
+                  alt="5 star rating"
+                />
+              </div>
+
+              <!-- Album Title -->
+              <h1 class="featured-title">Minecraft</h1>
+
+              <!-- Album Metadata -->
+              <div class="featured-meta">
+                <span>Album • 2025</span>
+                <span class="meta-details">11 songs • 33 minutes</span>
+              </div>
+              <!-- Album Metadata -->
+               <img
+                  class="player-image"
+                  src="images/games/games-player3-fav.png"
+                  alt="AAAAA"
+                />
+            </div>
+          </div>
+          
+
+          <!-- RIGHT PANEL -->
+          <div class="page-right">
+            <h1 class="section-title">Fav Games</h1>
+            <div class="two-cols">
+                          <!-- Favorite Albums Section -->
+            <section class="content-section">
+              <div class="item-list">
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/music-CANTRUSHGREATNESS.jpg"
+                      alt="CAN'T RUSH GREATNESS album cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>CAN'T RUSH GREATNESS</h3>
+                    <span>Central Cee</span>
+                    <span>17 songs • 49 minutes</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img src="images/music-GNX.jpg" alt="GNX album cover" />
+                  </div>
+                  <div class="item-details">
+                    <h3>GNX</h3>
+                    <span>Kendrick Lamar</span>
+                    <span>12 songs • 44 minutes</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/music-CHROMAKOPIA.jpg"
+                      alt="CHROMAKOPIA album cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>CHROMAKOPIA</h3>
+                    <span>Tyler the Creator</span>
+                    <span>14 songs • 53 minutes</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/music-KINGOFTHEMISCHIEVOUSSOUTHVOL2.jpg"
+                      alt="King Of The Mischievous South Vol. 2 album cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>King Of The Mischievous South Vol. 2</h3>
+                    <span>Denzel Curry</span>
+                    <span>15 songs • 34 minutes</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/music-AMERICANDREAM.jpg"
+                      alt="american dream album cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>american dream</h3>
+                    <span>21 Savage</span>
+                    <span>15 songs • 46 minutes</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img src="images/music-MUSIC.jpg" alt="MUSIC album cover" />
+                  </div>
+                  <div class="item-details">
+                    <h3>MUSIC</h3>
+                    <span>Playboi Carti</span>
+                    <span>30 songs • 1 hour 16 minutes</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Favorite Tracks Section -->
+            <section class="content-section">
+              <div class="item-list">
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/music-LYFESTYLE.jpg"
+                      alt="LYFESTYLE album cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>GEEK TIMË</h3>
+                    <span>LYFESTYLE • Yeat</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/music-HARDSTONEPSYCHO.jpg"
+                      alt="HARDSTONE PSYCHO album cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>BROTHER STONE (feat. Kodak Black)</h3>
+                    <span>HARDSTONE PSYCHO • Don Toliver</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/music-BADASS.jpg"
+                      alt="B4.DA.$$ album cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>Christ Conscious</h3>
+                    <span>B4.DA.$$ • Joey Badass</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/music-CANTRUSHGREATNESS.jpg"
+                      alt="CAN'T RUSH GREATNESS album cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>St. Patrick's</h3>
+                    <span>CAN'T RUSH GREATNESS • Central Cee</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/music-KINGOFCALIFORNIA.jpg"
+                      alt="KING OF CALIFORNIA single cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>KING OF CALIFORNIA</h3>
+                    <span>Single • Lil Darkie</span>
+                  </div>
+                </div>
+                <div class="item">
+                  <div class="item-thumbnail">
+                    <img
+                      src="images/music-HOPOFTHEPORCH.jpg"
+                      alt="HOP OFF THE PORCH single cover"
+                    />
+                  </div>
+                  <div class="item-details">
+                    <h3>HOP OFF THE PORCH</h3>
+                    <span>Single • GODHANDUSA</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
 
     <script>
       const musicButton = document.getElementById("music");
-      const projectsButton = document.getElementById("projects");
+      const animeButton = document.getElementById("anime");
+      const gamesButton = document.getElementById("games");
 
       const card = document.getElementById("card");
       const welcomeCard = document.getElementById("welcome-card");
       const musicCard = document.getElementById("music-card");
+      const animeCard = document.getElementById("anime-card");
+      const gamesCard = document.getElementById("games-card");
 
       const backButton = document.getElementById("back-button");
       const textbox = document.getElementById("textbox");
       const body = document.body;
 
       // Only include pages that actually exist
-      const pages = [musicCard].filter(Boolean);
+      const pages = [musicCard, animeCard, gamesCard].filter(Boolean);
 
       /* ---------- helpers ---------- */
 
@@ -438,7 +762,6 @@
 
       /* ---------- main ---------- */
 
-      // animation needs fixing
       function openPage(page) {
         // Start hiding welcome card
         welcomeCard.classList.add("hiding");
@@ -497,11 +820,8 @@
       /* ---------- events ---------- */
 
       musicButton.addEventListener("click", () => openPage(musicCard));
-      if (projectsButton) {
-        projectsButton.addEventListener("click", () =>
-          alert("Games page coming soon!")
-        );
-      }
+      animeButton.addEventListener("click", () => openPage(animeCard));
+      gamesButton.addEventListener("click", () => openPage(gamesCard));
 
       backButton.addEventListener("click", closePages);
 
@@ -617,10 +937,10 @@
           // Format number with commas
           if (count == 1) {
             uniqueVisitorsTooltip.textContent =
-          count.toLocaleString() + " unique visitor";
+              count.toLocaleString() + " unique visitor";
           } else {
             uniqueVisitorsTooltip.textContent =
-          count.toLocaleString() + " unique visitors";
+              count.toLocaleString() + " unique visitors";
           }
         }
       }

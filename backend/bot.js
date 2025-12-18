@@ -20,7 +20,7 @@ let userStatus = {
 // =========================
 // READY
 // =========================
-client.once('ready', async () => {
+client.once('clientReady', async () => {
   console.log(`✅ Bot online: ${client.user.tag}`);
 
   await checkUserStatus();
