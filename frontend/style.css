@@ -91,7 +91,9 @@ button {
    ======================================== */
 
 @keyframes scroll {
-  to { transform: translateX(-100%); }
+  to {
+    transform: translateX(-100%);
+  }
 }
 
 @keyframes fadeOutScale {
@@ -186,17 +188,23 @@ body.expanded #card-wrapper {
   transition: opacity 0.4s ease, transform 0.4s ease;
 }
 
-body.expanded .button-container {
+body.expanded .float-button {
   opacity: 0;
   transform: scale(0.9);
-  pointer-events: none;
+  pointer-events: none; 
 }
 
 .float-button {
   position: absolute;
   pointer-events: auto;
   transition: transform var(--transition-slow);
-  
+  user-select: none;
+
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
 }
 
 .float-button:hover {
@@ -207,8 +215,9 @@ body.expanded .button-container {
 #music {
   top: -80px;
   left: 10%;
-  width: clamp(150px, 15vw, 250px);
-  height: clamp(150px, 15vw, 250px);
+  /* width: clamp(200px, 15vw, 250px);
+  height: clamp(200px, 15vw, 250px); */
+  width: 200px;
   border-radius: var(--radius-lg);
   transform: translateY(0);
 }
@@ -222,23 +231,38 @@ body.expanded .button-container {
   width: 100%;
 }
 
-/* Other Float Buttons */
 #anime {
-  top: -65px;
+  top: -70px;
   right: 20%;
-  /* width: clamp(150px, 20vw, 300px);
-  height: clamp(150px, 20vw, 300px); */
-  background-color: var(--primary-yellow);
+  /* width: clamp(
+    200px,
+    16vw,
+    300px
+  ); */
+  width: 200px;
   transform: rotate(8deg);
 }
 
 #anime:hover {
-  transform: translateY(-66px) rotate(8deg);
+  transform: translateY(-50px) rotate(8deg);
+}
+#anime img {
+  height: 100%;
+  width: 100%;
+  min-height: 200px;
+  max-height: 200px;
 }
 
-#anime img {
-  width: clamp(150px, 20vw, 300px);
-  height: clamp(150px, 10vw, 300px);
+.animetv-logo {
+  position: absolute;
+  top: 0;
+  scale: 0;
+  transition: scale var(--transition-slow);
+}
+
+#anime:hover .animetv-logo {
+  scale: 1;
+  transition: scale var(--transition-slow);
 }
 
 .circle-1 {
@@ -260,17 +284,17 @@ body.expanded .button-container {
 }
 
 #games {
-  bottom: -10%;
+  bottom: -100px;
   left: 21%;
   /* background-color: var(--primary-green); */
-  width: clamp(150px, 20vw, 300px);
-  /* height: clamp(150px, 20vw, 300px); */
-  transform: rotate(-65deg);
+  /* width: clamp(200px, 20vw, 200px); */
+  width: 250px;
+  transform: rotate(-35deg);
   position: absolute;
 }
 
 #games:hover {
-  transform: translateY(66px) rotate(-65deg);
+  transform: translateY(50px) rotate(-65deg);
 }
 
 #games image {
@@ -373,10 +397,10 @@ body.expanded .button-container {
   max-height: 635px;
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-default);
-  transition: max-height 0.7s cubic-bezier(0.4, 0, 0.2, 1),
-              box-shadow 0.7s ease;
+  transition: max-height 0.7s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.7s ease;
   display: grid;
-  align-items: center;
+  /* align-items: center;
+  place-items: center;  */
 }
 
 #card.expanded {
@@ -408,7 +432,10 @@ body.expanded .button-container {
   grid-template-columns: auto auto;
   align-items: center;
   gap: var(--spacing-lg);
-  max-width: 100%;
+   height: 100%; 
+  width: 100%;  
+  min-height: 635px;
+  align-content: center;
 }
 
 #welcome-card.hiding {
@@ -426,7 +453,7 @@ body.expanded .button-container {
 
 #welcome-card .welcome-left {
   padding: var(--spacing-lg);
-  padding-left: calc(var(--spacing-lg)*2);
+  padding-left: calc(var(--spacing-lg) * 2);
   padding-right: 0;
   display: flex;
   flex-direction: column;
@@ -505,7 +532,7 @@ body.expanded .button-container {
 }
 
 #welcome-card .tooltiptext::after {
-  content: '';
+  content: "";
   position: absolute;
   top: 100%;
   left: 50%;
@@ -622,7 +649,8 @@ body.expanded .button-container {
 /* Featured image with shadow */
 .featured-image {
   border-radius: var(--radius-md);
-  box-shadow: clamp(10px, 2vw, 20px) clamp(10px, 2vw, 20px) var(--primary-lightgray);
+  box-shadow: clamp(10px, 2vw, 20px) clamp(10px, 2vw, 20px)
+    var(--primary-lightgray);
   position: relative;
   width: 100%;
   margin-bottom: var(--spacing-lg);
@@ -790,7 +818,6 @@ body.expanded .button-container {
   line-height: 1.3;
 }
 
-
 /* ========================================
    ANIME CARD - CUSTOM LAYOUT
    ======================================== */
@@ -811,7 +838,7 @@ body.expanded .button-container {
   font-family: impact, sans-serif;
   font-size: clamp(32px, 4vw, 70px);
   line-height: 1;
-  flex: 1 0 auto; 
+  flex: 1 0 auto;
 }
 
 #anime-card .anime-studio {
@@ -855,7 +882,7 @@ body.expanded .button-container {
 #anime-card .item-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: repeat(2, auto); 
+  grid-template-rows: repeat(2, auto);
   gap: clamp(15px, 2.5vw, 35px);
   width: 100%;
 }
@@ -866,8 +893,7 @@ body.expanded .button-container {
 
 #anime-card .item-thumbnail img {
   width: clamp(100px, 12vw, 250px);
-  max-height: 320pxtsorry was afk
-  ;
+  max-height: 320px;
   /* height: clamp(60px, 7vw, 90px); */
   object-fit: cover;
   box-shadow: clamp(6px, 1vw, 8px) clamp(6px, 1vw, 8px) var(--primary-lightgray);
@@ -907,7 +933,7 @@ body.expanded .button-container {
     flex-direction: column;
     align-items: flex-start;
   }
-  
+
   .anime-studio {
     align-items: flex-start;
     text-align: left;
@@ -999,13 +1025,16 @@ body.expanded .button-container {
   line-height: 1.3;
 }
 
-
 /* ========================================
    RESPONSIVE MEDIA QUERIES
    ======================================== */
 @media (max-width: 1100px) {
   #card-wrapper {
     margin-top: 5rem;
+  }
+
+  #textbox {
+    display: none;
   }
 
   .card-container,
@@ -1041,7 +1070,7 @@ body.expanded .button-container {
   #anime-card .item-list {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(3, auto); 
+    grid-template-rows: repeat(3, auto);
     gap: clamp(15px, 2.5vw, 35px);
     width: 100%;
   }
@@ -1050,9 +1079,10 @@ body.expanded .button-container {
     width: clamp(100px, 40vw, 350px);
     /* height: clamp(60px, 7vw, 90px); */
     object-fit: cover;
-    box-shadow: clamp(6px, 1vw, 8px) clamp(6px, 1vw, 8px) var(--primary-lightgray);
+    box-shadow: clamp(6px, 1vw, 8px) clamp(6px, 1vw, 8px)
+      var(--primary-lightgray);
   }
-  }
+}
 
 @media (max-width: 844px) {
   body {
@@ -1093,7 +1123,7 @@ body.expanded .button-container {
 
   #welcome-card {
     grid-template-columns: 1fr;
-    grid-template-rows: auto auto; 
+    grid-template-rows: auto auto;
     padding-bottom: 50px;
   }
 

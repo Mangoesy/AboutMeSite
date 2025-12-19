@@ -1,6 +1,7 @@
 // server.js - Backend Server with Discord Bot and View Tracking
 const express = require('express');
 const cors = require('cors');
+const path = require('path');
 require('dotenv').config();
 const { startBot, getUserStatus } = require('./bot');
 const {
@@ -18,6 +19,12 @@ const PORT = 3000;
 
 app.use(cors());
 app.use(express.json());
+
+app.use(express.static(path.join(__dirname, "../FRONTEND")));
+app.get("/", (req, res) => {
+  res.sendFile(path.join(__dirname, "../FRONTEND/index.html"));
+});
+
 
 // Helper function to get IP address
 function getClientIP(req) {
@@ -163,10 +170,14 @@ app.get('/api/views/stats', async (req, res) => {
 
 // ==================== START SERVER ====================
 
-app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`);
-  console.log(`Visit: http://localhost:${PORT}/api/user`);
-  console.log(`View tracking enabled at: http://localhost:${PORT}/api/track-view`);
+// app.listen(PORT, () => {
+//   console.log(`Server running on http://localhost:${PORT}`);
+//   console.log(`Visit: http://localhost:${PORT}/api/user`);
+//   console.log(`View tracking enabled at: http://localhost:${PORT}/api/track-view`);
+//   startBot();
+// });
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Server running on port ${PORT}`);
   startBot();
 });
 
