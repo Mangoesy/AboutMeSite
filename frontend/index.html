@@ -63,8 +63,8 @@
         </div>
 
         <!-- Welcome Card -->
-        <article id="welcome-card">
-          <div class="card-container">
+        <article id="welcome-card" class="card-container">
+          <div class="welcome-content">
             <div class="welcome-left">
               <img
                 src="./images/welcome/welcome-pfp.png"
@@ -207,7 +207,15 @@
             </div>
           </div>
           <div class="welcome-navigation-buttons">
-            aaa
+            <div id="music2" class="button">
+              <span>MUSIC</span>
+            </div>
+            <div id="anime2" class="button">
+              <span>ANIME</span>
+            </div>
+            <div id="games2" class="button">
+              <span>GAMES</span>
+            </div>
           </div>
         </article>
 
@@ -674,8 +682,11 @@
 
     <script>
       const musicButton = document.getElementById("music");
+      const musicButton2 = document.getElementById("music2");
       const animeButton = document.getElementById("anime");
+      const animeButton2 = document.getElementById("anime2");
       const gamesButton = document.getElementById("games");
+      const gamesButton2 = document.getElementById("games2");
 
       const card = document.getElementById("card");
       const welcomeCard = document.getElementById("welcome-card");
@@ -803,6 +814,10 @@
       musicButton.addEventListener("click", () => openPage(musicCard));
       animeButton.addEventListener("click", () => openPage(animeCard));
       gamesButton.addEventListener("click", () => openPage(gamesCard));
+
+      musicButton2.addEventListener("click", () => openPage(musicCard));
+      animeButton2.addEventListener("click", () => openPage(animeCard));
+      gamesButton2.addEventListener("click", () => openPage(gamesCard));
 
       backButton.addEventListener("click", closePages);
 
