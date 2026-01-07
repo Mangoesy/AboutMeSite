@@ -5,19 +5,19 @@ FROM node:20-alpine
 WORKDIR /app
 
 # Copy backend package files
-COPY BACKEND/package*.json ./BACKEND/
+COPY backend/package*.json ./backend/
 
 # Install dependencies
-WORKDIR /app/BACKEND
+WORKDIR /app/backend
 RUN npm ci --omit=dev
 
 # Copy full project
 WORKDIR /app
-COPY BACKEND ./BACKEND
-COPY FRONTEND ./FRONTEND
+COPY backend ./backend
+COPY frontend ./frontend
 
 # Expose backend port
 EXPOSE 3000
 
 # Start server
-CMD ["node", "BACKEND/server.js"]
+CMD ["node", "backend/server.js"]
